@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X and O Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>X and O GAME</h1>
+    <h3 id="informat">Player X's Turn</h3>
+    <div class="box">
+        <div class="row1">
+            <button id="r1c1" onclick="r1c1()"></button>
+            <button id="r1c2" onclick="r1c2()"></button>
+            <button id="r1c3" onclick="r1c3()"></button>
+        </div>
+        <div class="row2">
+            <button id="r2c1" onclick="r2c1()"></button>
+            <button id="r2c2" onclick="r2c2()"></button>
+            <button id="r2c3" onclick="r2c3()"></button>
+        </div>
+        <div class="row3">
+            <button id="r3c1" onclick="r3c1()"></button>
+            <button id="r3c2" onclick="r3c2()"></button>
+            <button id="r3c3" onclick="r3c3()"></button>
+        </div>
+    </div>
+    <p id="CurrentPlayer">X</p>
+    <button id="NextRound" onclick="nextRound()">Next Round</button>
+    <div class="X-row">
+        <div class="X-name">X</div>
+        <div class="X-value" id="X">0</div>
+    </div>
+    <div class="O-row">
+        <div class="O-name">O</div>
+        <div class="O-value" id="O">0</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
